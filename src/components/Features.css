@@ -1,0 +1,159 @@
+.features {
+  padding: 100px 20px;
+  background-color: #000000;
+}
+
+.features-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.features-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.features-subtitle {
+  font-size: 1.125rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 60px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.features-showcase {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 60px;
+}
+
+.feature-card {
+  background-color: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 48px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.savings-feature {
+  background: linear-gradient(135deg, rgba(22, 163, 74, 0.1) 0%, transparent 100%);
+}
+
+.global-feature {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, transparent 100%);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.feature-icon-large {
+  font-size: 4rem;
+  margin-bottom: 24px;
+}
+
+.feature-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 32px;
+}
+
+.feature-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #16a34a;
+  margin-bottom: 32px;
+}
+
+.feature-graph {
+  margin-top: 32px;
+}
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  height: 120px;
+}
+
+.bar {
+  flex: 1;
+  background: linear-gradient(to top, #16a34a, #22c55e);
+  border-radius: 4px 4px 0 0;
+  min-height: 20px;
+  transition: all 0.3s ease;
+}
+
+.transfer-amounts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 32px 0;
+}
+
+.transfer-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.flag {
+  font-size: 2rem;
+}
+
+.amount {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.money-icon {
+  font-size: 3rem;
+  position: absolute;
+  bottom: 32px;
+  right: 32px;
+  opacity: 0.3;
+}
+
+@media (max-width: 968px) {
+  .features-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    min-height: 350px;
+    padding: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .features {
+    padding: 60px 20px;
+  }
+
+  .feature-card {
+    padding: 32px;
+    min-height: 300px;
+  }
+
+  .feature-icon-large {
+    font-size: 3rem;
+  }
+
+  .feature-value {
+    font-size: 2rem;
+  }
+}
